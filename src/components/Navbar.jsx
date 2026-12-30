@@ -44,8 +44,8 @@ export default function Navbar({ darkMode, setDarkMode }) {
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
       isScrolled 
         ? darkMode 
-          ? 'bg-[#0A0E17]/90 backdrop-blur-xl border-b border-slate-800/80 shadow-2xl py-3' 
-          : 'bg-white/95 backdrop-blur-xl border-b border-slate-200 shadow-sm py-3'
+          ? 'bg-[#070B18]/90 backdrop-blur-xl border-b border-[#1C2B57] shadow-lg shadow-black/30 py-3' 
+          : 'bg-white/95 backdrop-blur-xl border-b border-slate-200/80 shadow-sm py-3'
         : 'bg-transparent py-5'
     }`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -53,7 +53,9 @@ export default function Navbar({ darkMode, setDarkMode }) {
           
           {/* Logo */}
           <a href="#home" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-xl p-0.5 bg-slate-900 border border-slate-700/80 shadow-md group-hover:scale-105 transition-transform overflow-hidden shrink-0">
+            <div className={`w-10 h-10 rounded-xl p-0.5 border shadow-md group-hover:scale-105 transition-transform overflow-hidden shrink-0 ${
+              darkMode ? 'bg-[#0c142b] border-[#263E80]' : 'bg-white border-[#0c142b]/25'
+            }`}>
               <img
                 src={personalDetails.profileImage}
                 alt={personalDetails.name}
@@ -64,8 +66,8 @@ export default function Navbar({ darkMode, setDarkMode }) {
               <span className={`font-bold text-lg tracking-tight block ${darkMode ? 'text-white' : 'text-slate-900'}`}>
                 Abhishek Kachhawa
               </span>
-              <span className={`text-xs font-semibold block ${darkMode ? 'text-blue-400' : 'text-blue-900'}`}>
-                Sr. Flutter Developer
+              <span className={`text-xs font-semibold block ${darkMode ? 'text-[#88A6FF]' : 'text-[#0c142b]'}`}>
+                Software Engineer
               </span>
             </div>
           </a>
@@ -73,8 +75,8 @@ export default function Navbar({ darkMode, setDarkMode }) {
           {/* Desktop Nav Links */}
           <nav className={`hidden md:flex items-center gap-1 p-1.5 rounded-full border backdrop-blur-md transition-colors ${
             darkMode 
-              ? 'bg-[#111827]/90 border-slate-800/80 shadow-lg' 
-              : 'bg-slate-100 border-slate-200 shadow-sm'
+              ? 'bg-[#0c142b]/95 border-[#1C2B57] shadow-lg shadow-black/25' 
+              : 'bg-white/90 border-slate-200 shadow-sm'
           }`}>
             {navLinks.map((link) => {
               const isActive = activeSection === link.href.substring(1);
@@ -85,11 +87,11 @@ export default function Navbar({ darkMode, setDarkMode }) {
                   className={`px-4 py-2 text-xs sm:text-sm font-medium rounded-full transition-all duration-200 ${
                     isActive
                       ? darkMode
-                        ? 'bg-blue-600 text-white font-bold shadow-lg shadow-blue-600/30 scale-105'
-                        : 'bg-slate-900 text-white font-bold shadow-md scale-105'
+                        ? 'bg-[#1D357A] text-white font-semibold border border-[#4F75E8]/40 shadow-md shadow-black/40'
+                        : 'bg-[#0c142b] text-white font-semibold shadow-md shadow-[#0c142b]/25'
                       : darkMode
-                        ? 'text-slate-300 hover:text-white hover:bg-slate-800/80'
-                        : 'text-slate-700 hover:text-slate-950 hover:bg-slate-200/80 font-semibold'
+                        ? 'text-slate-300 hover:text-white hover:bg-[#15244F]'
+                        : 'text-slate-600 hover:text-[#0c142b] hover:bg-[#0c142b]/[0.06] font-semibold'
                   }`}
                 >
                   {link.name}
@@ -103,10 +105,10 @@ export default function Navbar({ darkMode, setDarkMode }) {
             {/* Theme Toggle */}
             <button
               onClick={() => setDarkMode(!darkMode)}
-              className={`p-2.5 rounded-xl border transition-all ${
+              className={`p-2.5 rounded-xl border transition-all cursor-pointer ${
                 darkMode 
-                  ? 'bg-[#111827] border-slate-800 text-amber-400 hover:bg-slate-800 hover:border-slate-700' 
-                  : 'bg-white border-slate-300 text-slate-700 hover:bg-slate-100 shadow-sm'
+                  ? 'bg-[#0c142b] border-[#1C2B57] text-amber-400 hover:bg-[#15244F] hover:border-[#4F75E8]/50' 
+                  : 'bg-white border-slate-200 text-[#0c142b] hover:bg-[#0c142b]/[0.06] hover:border-[#0c142b]/40 shadow-sm'
               }`}
               title={darkMode ? "Switch to Light Mode" : "Switch to Dark Mode"}
             >
@@ -121,8 +123,8 @@ export default function Navbar({ darkMode, setDarkMode }) {
               rel="noreferrer"
               className={`inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold border transition-all ${
                 darkMode
-                  ? 'bg-[#111827] border-slate-700/80 text-slate-200 hover:bg-slate-800 hover:border-slate-500 shadow-sm'
-                  : 'bg-white border-2 border-slate-900 text-slate-900 hover:bg-slate-900 hover:text-white shadow-sm'
+                  ? 'bg-[#0c142b] border-[#263E80] text-slate-200 hover:bg-[#15244F] hover:border-[#4F75E8]/60 shadow-sm'
+                  : 'bg-white border-[#0c142b]/30 text-[#0c142b] hover:bg-[#0c142b]/[0.06] hover:border-[#0c142b] shadow-sm'
               }`}
               title="Download Resume PDF"
             >
@@ -135,8 +137,8 @@ export default function Navbar({ darkMode, setDarkMode }) {
               href="#contact"
               className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-bold text-white shadow-lg transition-all hover:-translate-y-0.5 active:translate-y-0 ${
                 darkMode
-                  ? 'bg-blue-600 hover:bg-blue-500 shadow-blue-600/30'
-                  : 'bg-slate-900 hover:bg-slate-800 shadow-slate-900/20'
+                  ? 'bg-[#1D357A] hover:bg-[#25449C] border border-[#4F75E8]/40 shadow-black/40'
+                  : 'bg-[#0c142b] hover:bg-[#16234a] shadow-[#0c142b]/25'
               }`}
             >
               Hire Me
@@ -150,8 +152,8 @@ export default function Navbar({ darkMode, setDarkMode }) {
               onClick={() => setDarkMode(!darkMode)}
               className={`p-2.5 rounded-xl border transition-all ${
                 darkMode 
-                  ? 'bg-[#111827] border-slate-800 text-amber-400' 
-                  : 'bg-white border-slate-200 text-slate-700 shadow-sm'
+                  ? 'bg-[#0c142b] border-[#1C2B57] text-amber-400' 
+                  : 'bg-white border-slate-200 text-[#0c142b] shadow-sm'
               }`}
             >
               {darkMode ? <Sun size={18} /> : <Moon size={18} />}
@@ -161,8 +163,8 @@ export default function Navbar({ darkMode, setDarkMode }) {
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className={`p-2.5 rounded-xl border transition-all ${
                 darkMode 
-                  ? 'bg-[#111827] border-slate-800 text-slate-300' 
-                  : 'bg-white border-slate-200 text-slate-700 shadow-sm'
+                  ? 'bg-[#0c142b] border-[#1C2B57] text-slate-300' 
+                  : 'bg-white border-slate-200 text-[#0c142b] shadow-sm'
               }`}
             >
               {mobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
@@ -175,7 +177,7 @@ export default function Navbar({ darkMode, setDarkMode }) {
       {/* Mobile Drawer Navigation */}
       {mobileMenuOpen && (
         <div className={`md:hidden px-4 pt-4 pb-6 border-b shadow-xl ${
-          darkMode ? 'bg-[#0A0E17] border-slate-800' : 'bg-white border-slate-200'
+          darkMode ? 'bg-[#070B18] border-[#1C2B57]' : 'bg-white border-slate-200'
         }`}>
           <div className="flex flex-col gap-2 text-left">
             {navLinks.map((link) => (
@@ -185,16 +187,16 @@ export default function Navbar({ darkMode, setDarkMode }) {
                 onClick={() => setMobileMenuOpen(false)}
                 className={`px-4 py-3 rounded-xl text-base font-medium transition-colors ${
                   activeSection === link.href.substring(1)
-                    ? darkMode ? 'bg-blue-600 text-white font-bold shadow-md' : 'bg-slate-900 text-white font-bold shadow-md'
+                    ? darkMode ? 'bg-[#1D357A] text-white font-bold border border-[#4F75E8]/40 shadow-md' : 'bg-[#0c142b] text-white font-bold shadow-md'
                     : darkMode
-                      ? 'text-slate-300 hover:bg-slate-900'
-                      : 'text-slate-700 hover:bg-slate-100 font-semibold'
+                      ? 'text-slate-300 hover:bg-[#0c142b]'
+                      : 'text-slate-700 hover:bg-[#0c142b]/[0.06] font-semibold'
                 }`}
               >
                 {link.name}
               </a>
             ))}
-            <div className="flex flex-col gap-2 pt-2 border-t border-slate-800/40">
+            <div className={`flex flex-col gap-2 pt-3 border-t ${darkMode ? 'border-[#1C2B57]' : 'border-slate-200'}`}>
               <a
                 href={encodeURI(personalDetails.resumeUrl)}
                 download="Abhishek_Kachhawa_Resume.pdf"
@@ -202,7 +204,7 @@ export default function Navbar({ darkMode, setDarkMode }) {
                 rel="noreferrer"
                 onClick={() => setMobileMenuOpen(false)}
                 className={`inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-base font-bold ${
-                  darkMode ? 'bg-[#111827] border border-slate-700 text-slate-200' : 'border-2 border-slate-900 text-slate-900'
+                  darkMode ? 'bg-[#0c142b] border border-[#263E80] text-slate-200' : 'border border-[#0c142b]/30 bg-[#0c142b]/[0.06] text-[#0c142b]'
                 }`}
               >
                 <Download size={18} />
@@ -212,7 +214,7 @@ export default function Navbar({ darkMode, setDarkMode }) {
                 href="#contact"
                 onClick={() => setMobileMenuOpen(false)}
                 className={`text-center px-4 py-3 rounded-xl text-base font-bold text-white shadow-md ${
-                  darkMode ? 'bg-blue-600' : 'bg-slate-900'
+                  darkMode ? 'bg-[#1D357A] border border-[#4F75E8]/40' : 'bg-[#0c142b]'
                 }`}
               >
                 Get In Touch

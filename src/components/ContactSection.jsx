@@ -30,18 +30,18 @@ export default function ContactSection({ darkMode }) {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider mb-4 ${
-            darkMode ? 'bg-blue-950/60 border border-blue-800/60 text-blue-400' : 'bg-slate-100 border border-slate-300 text-slate-900'
+          <div className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border text-xs font-semibold uppercase tracking-wider mb-4 ${
+            darkMode ? 'bg-[#15244F] border-[#263E80] text-[#B3C7FF]' : 'bg-[#0c142b]/[0.06] border-[#0c142b]/20 text-[#0c142b]'
           }`}>
             <Mail size={14} /> Get In Touch
           </div>
           <h2 className={`text-3xl sm:text-4xl font-extrabold tracking-tight mb-4 ${
             darkMode ? 'text-white' : 'text-slate-900'
           }`}>
-            Let's Build Something <span className={darkMode ? 'text-blue-400' : 'text-blue-900 underline decoration-2 underline-offset-4'}>Extraordinary Together</span>
+            Let's Build Something <span className={darkMode ? 'text-[#88A6FF]' : 'text-[#0c142b]'}>Extraordinary Together</span>
           </h2>
           <p className={`text-base sm:text-lg ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
-            Whether you have a new Flutter app project, a full-stack engineering role, or a consultation query — feel free to connect!
+            Whether you have a Software Engineering role, a full-stack / multi-platform product, or a Gen AI & cloud project — feel free to connect!
           </p>
         </div>
 
@@ -52,26 +52,26 @@ export default function ContactSection({ darkMode }) {
             
             {/* Email Card */}
             <div className={`p-6 rounded-3xl border transition-all ${
-              darkMode ? 'bg-[#111827]/90 border-slate-800/90 shadow-xl' : 'bg-white border-slate-200 shadow-sm'
+              darkMode ? 'bg-[#0c142b] border-[#1C2B57] shadow-xl shadow-black/25' : 'bg-white border-slate-200 shadow-sm'
             }`}>
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-4">
-                  <div className={`p-3.5 rounded-2xl border ${darkMode ? 'bg-[#0B0F19] border-blue-900/40 text-blue-400' : 'bg-slate-100 border-slate-200 text-slate-900'}`}>
+                  <div className={`p-3.5 rounded-2xl border ${darkMode ? 'bg-[#080D1D] border-[#1C2B57] text-[#88A6FF]' : 'bg-[#0c142b]/[0.06] border-[#0c142b]/15 text-[#0c142b]'}`}>
                     <Mail size={22} />
                   </div>
                   <div>
-                    <span className="text-xs text-slate-400 font-medium block">Email Address</span>
-                    <a href={`mailto:${personalDetails.email}`} className={`font-semibold text-sm sm:text-base transition-colors ${darkMode ? 'text-white hover:text-blue-400' : 'text-slate-900 hover:text-blue-900'}`}>
+                    <span className={`text-xs font-medium block ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>Email Address</span>
+                    <a href={`mailto:${personalDetails.email}`} className={`font-semibold text-sm sm:text-base transition-colors ${darkMode ? 'text-white hover:text-[#88A6FF]' : 'text-slate-900 hover:text-[#0c142b]'}`}>
                       {personalDetails.email}
                     </a>
                   </div>
                 </div>
                 <button
                   onClick={() => handleCopy(personalDetails.email, 'email')}
-                  className={`p-2.5 rounded-xl border transition-colors ${
+                  className={`p-2.5 rounded-xl border transition-colors cursor-pointer ${
                     copiedField === 'email'
-                      ? 'bg-emerald-500/20 border-emerald-500/40 text-emerald-400'
-                      : darkMode ? 'bg-[#0B0F19] border-slate-800 text-slate-400 hover:text-white' : 'bg-slate-100 border-slate-200 text-slate-600'
+                      ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-500'
+                      : darkMode ? 'bg-[#080D1D] border-[#1C2B57] text-slate-400 hover:text-white' : 'bg-slate-50 border-slate-200 text-slate-600 hover:text-[#0c142b]'
                   }`}
                   title="Copy Email"
                 >
@@ -82,26 +82,26 @@ export default function ContactSection({ darkMode }) {
 
             {/* Phone Card */}
             <div className={`p-6 rounded-3xl border transition-all ${
-              darkMode ? 'bg-[#111827]/90 border-slate-800/90 shadow-xl' : 'bg-white border-slate-200 shadow-sm'
+              darkMode ? 'bg-[#0c142b] border-[#1C2B57] shadow-xl shadow-black/25' : 'bg-white border-slate-200 shadow-sm'
             }`}>
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-4">
-                  <div className={`p-3.5 rounded-2xl border ${darkMode ? 'bg-[#0B0F19] border-blue-900/40 text-blue-400' : 'bg-slate-100 border-slate-200 text-slate-900'}`}>
+                  <div className={`p-3.5 rounded-2xl border ${darkMode ? 'bg-[#080D1D] border-[#1C2B57] text-[#88A6FF]' : 'bg-[#0c142b]/[0.06] border-[#0c142b]/15 text-[#0c142b]'}`}>
                     <Phone size={22} />
                   </div>
                   <div>
-                    <span className="text-xs text-slate-400 font-medium block">Direct Phone</span>
-                    <a href={`tel:${personalDetails.phone}`} className={`font-semibold text-sm sm:text-base transition-colors ${darkMode ? 'text-white hover:text-blue-400' : 'text-slate-900 hover:text-blue-900'}`}>
+                    <span className={`text-xs font-medium block ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>Direct Phone</span>
+                    <a href={`tel:${personalDetails.phone}`} className={`font-semibold text-sm sm:text-base transition-colors ${darkMode ? 'text-white hover:text-[#88A6FF]' : 'text-slate-900 hover:text-[#0c142b]'}`}>
                       {personalDetails.phone}
                     </a>
                   </div>
                 </div>
                 <button
                   onClick={() => handleCopy(personalDetails.phone, 'phone')}
-                  className={`p-2.5 rounded-xl border transition-colors ${
+                  className={`p-2.5 rounded-xl border transition-colors cursor-pointer ${
                     copiedField === 'phone'
-                      ? 'bg-emerald-500/20 border-emerald-500/40 text-emerald-400'
-                      : darkMode ? 'bg-[#0B0F19] border-slate-800 text-slate-400 hover:text-white' : 'bg-slate-100 border-slate-200 text-slate-600'
+                      ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-500'
+                      : darkMode ? 'bg-[#080D1D] border-[#1C2B57] text-slate-400 hover:text-white' : 'bg-slate-50 border-slate-200 text-slate-600 hover:text-[#0c142b]'
                   }`}
                   title="Copy Phone"
                 >
@@ -112,14 +112,14 @@ export default function ContactSection({ darkMode }) {
 
             {/* Location Card */}
             <div className={`p-6 rounded-3xl border transition-all ${
-              darkMode ? 'bg-[#111827]/90 border-slate-800/90 shadow-xl' : 'bg-white border-slate-200 shadow-sm'
+              darkMode ? 'bg-[#0c142b] border-[#1C2B57] shadow-xl shadow-black/25' : 'bg-white border-slate-200 shadow-sm'
             }`}>
               <div className="flex items-center gap-4">
-                <div className={`p-3.5 rounded-2xl border ${darkMode ? 'bg-[#0B0F19] border-blue-900/40 text-blue-400' : 'bg-slate-100 border-slate-200 text-slate-900'}`}>
+                <div className={`p-3.5 rounded-2xl border ${darkMode ? 'bg-[#080D1D] border-[#1C2B57] text-[#88A6FF]' : 'bg-[#0c142b]/[0.06] border-[#0c142b]/15 text-[#0c142b]'}`}>
                   <MapPin size={22} />
                 </div>
                 <div>
-                  <span className="text-xs text-slate-400 font-medium block">Location</span>
+                  <span className={`text-xs font-medium block ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>Location</span>
                   <p className={`font-semibold text-sm sm:text-base ${darkMode ? 'text-white' : 'text-slate-900'}`}>
                     Indore / Tarana, Ujjain (M.P), India
                   </p>
@@ -129,7 +129,7 @@ export default function ContactSection({ darkMode }) {
 
             {/* Direct Channels */}
             <div className={`p-6 rounded-3xl border ${
-              darkMode ? 'bg-[#0E1526] border-slate-800' : 'bg-slate-50 border-slate-200'
+              darkMode ? 'bg-[#0c142b]/80 border-[#1C2B57]' : 'bg-white border-slate-200 shadow-sm'
             }`}>
               <h4 className={`text-sm font-bold uppercase tracking-wider mb-4 ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>
                 Social Channels
@@ -139,8 +139,10 @@ export default function ContactSection({ darkMode }) {
                   href={personalDetails.linkedin}
                   target="_blank"
                   rel="noreferrer"
-                  className={`flex-1 flex items-center justify-center gap-2 py-3 px-4 rounded-xl font-semibold text-sm transition-colors shadow-md ${
-                    darkMode ? 'bg-blue-600 text-white hover:bg-blue-500 shadow-blue-600/30' : 'bg-slate-900 text-white hover:bg-slate-800'
+                  className={`flex-1 flex items-center justify-center gap-2 py-3 px-4 rounded-xl font-semibold text-sm text-white transition-all shadow-md ${
+                    darkMode
+                      ? 'bg-[#1D357A] hover:bg-[#25449C] border border-[#4F75E8]/40 shadow-black/30'
+                      : 'bg-[#0c142b] hover:bg-[#16234a] shadow-[#0c142b]/20'
                   }`}
                 >
                   <LinkedinIcon size={18} /> LinkedIn
@@ -150,7 +152,7 @@ export default function ContactSection({ darkMode }) {
                   target="_blank"
                   rel="noreferrer"
                   className={`flex-1 flex items-center justify-center gap-2 py-3 px-4 rounded-xl font-semibold text-sm border transition-colors ${
-                    darkMode ? 'bg-[#111827] border-slate-700 text-white hover:bg-slate-800' : 'bg-white border-slate-300 text-slate-900 hover:bg-slate-100'
+                    darkMode ? 'bg-[#080D1D] border-[#263E80] text-white hover:bg-[#15244F]' : 'bg-[#0c142b]/[0.05] border-[#0c142b]/25 text-[#0c142b] hover:bg-[#0c142b]/[0.1]'
                   }`}
                 >
                   <GithubIcon size={18} /> GitHub
@@ -164,8 +166,8 @@ export default function ContactSection({ darkMode }) {
           <div className="lg:col-span-7">
             <div className={`p-8 rounded-3xl border ${
               darkMode 
-                ? 'bg-[#111827]/90 border-slate-800/90 shadow-2xl backdrop-blur-xl' 
-                : 'bg-white border-slate-200 shadow-md'
+                ? 'bg-[#0c142b] border-[#1C2B57] shadow-2xl shadow-black/30 backdrop-blur-xl' 
+                : 'bg-white border-slate-200 shadow-sm'
             }`}>
               <h3 className={`text-2xl font-bold mb-2 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
                 Send Me a Message
@@ -176,11 +178,11 @@ export default function ContactSection({ darkMode }) {
 
               {submitted ? (
                 <div className="p-8 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-center space-y-3 my-6 animate-fadeIn">
-                  <div className="w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 mx-auto flex items-center justify-center">
+                  <div className="w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-500 mx-auto flex items-center justify-center">
                     <Check size={24} />
                   </div>
-                  <h4 className="text-xl font-bold text-emerald-400">Message Received!</h4>
-                  <p className="text-sm text-slate-300">
+                  <h4 className={`text-xl font-bold ${darkMode ? 'text-emerald-400' : 'text-emerald-700'}`}>Message Received!</h4>
+                  <p className={`text-sm ${darkMode ? 'text-slate-300' : 'text-slate-600'}`}>
                     Thank you for reaching out, Abhishek will get back to you shortly.
                   </p>
                 </div>
@@ -199,8 +201,8 @@ export default function ContactSection({ darkMode }) {
                         placeholder="John Doe"
                         className={`w-full px-4 py-3 rounded-xl text-sm border outline-none transition-all ${
                           darkMode
-                            ? 'bg-[#0B0F19] border-slate-800 text-white focus:border-blue-500'
-                            : 'bg-slate-50 border-slate-300 text-slate-900 focus:border-slate-900'
+                            ? 'bg-[#080D1D] border-[#1C2B57] text-white placeholder:text-slate-500 focus:border-[#4F75E8]'
+                            : 'bg-slate-50 border-slate-200 text-slate-900 placeholder:text-slate-400 focus:border-[#0c142b] focus:bg-white'
                         }`}
                       />
                     </div>
@@ -217,8 +219,8 @@ export default function ContactSection({ darkMode }) {
                         placeholder="john@example.com"
                         className={`w-full px-4 py-3 rounded-xl text-sm border outline-none transition-all ${
                           darkMode
-                            ? 'bg-[#0B0F19] border-slate-800 text-white focus:border-blue-500'
-                            : 'bg-slate-50 border-slate-300 text-slate-900 focus:border-slate-900'
+                            ? 'bg-[#080D1D] border-[#1C2B57] text-white placeholder:text-slate-500 focus:border-[#4F75E8]'
+                            : 'bg-slate-50 border-slate-200 text-slate-900 placeholder:text-slate-400 focus:border-[#0c142b] focus:bg-white'
                         }`}
                       />
                     </div>
@@ -235,8 +237,8 @@ export default function ContactSection({ darkMode }) {
                       placeholder="Flutter App Project / Job Opportunity"
                       className={`w-full px-4 py-3 rounded-xl text-sm border outline-none transition-all ${
                         darkMode
-                          ? 'bg-[#0B0F19] border-slate-800 text-white focus:border-blue-500'
-                          : 'bg-slate-50 border-slate-300 text-slate-900 focus:border-slate-900'
+                          ? 'bg-[#080D1D] border-[#1C2B57] text-white placeholder:text-slate-500 focus:border-[#4F75E8]'
+                          : 'bg-slate-50 border-slate-200 text-slate-900 placeholder:text-slate-400 focus:border-[#0c142b] focus:bg-white'
                       }`}
                     />
                   </div>
@@ -253,16 +255,18 @@ export default function ContactSection({ darkMode }) {
                       placeholder="Hi Abhishek, I would like to discuss..."
                       className={`w-full px-4 py-3 rounded-xl text-sm border outline-none transition-all ${
                         darkMode
-                          ? 'bg-[#0B0F19] border-slate-800 text-white focus:border-blue-500'
-                          : 'bg-slate-50 border-slate-300 text-slate-900 focus:border-slate-900'
+                          ? 'bg-[#080D1D] border-[#1C2B57] text-white placeholder:text-slate-500 focus:border-[#4F75E8]'
+                          : 'bg-slate-50 border-slate-200 text-slate-900 placeholder:text-slate-400 focus:border-[#0c142b] focus:bg-white'
                       }`}
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className={`w-full inline-flex items-center justify-center gap-2 py-4 px-6 rounded-xl font-bold text-white shadow-xl transition-all hover:-translate-y-0.5 ${
-                      darkMode ? 'bg-blue-600 hover:bg-blue-500 shadow-blue-600/30' : 'bg-slate-900 hover:bg-slate-800 shadow-slate-900/20'
+                    className={`w-full inline-flex items-center justify-center gap-2 py-4 px-6 rounded-xl font-bold text-white shadow-lg transition-all hover:-translate-y-0.5 cursor-pointer ${
+                      darkMode
+                        ? 'bg-[#1D357A] hover:bg-[#25449C] border border-[#4F75E8]/40 shadow-black/40'
+                        : 'bg-[#0c142b] hover:bg-[#16234a] shadow-[#0c142b]/25'
                     }`}
                   >
                     <Send size={18} />

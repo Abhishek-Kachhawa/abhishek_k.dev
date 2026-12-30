@@ -15,27 +15,27 @@ export default function HeroSection({ darkMode }) {
 
             {/* Status Pill */}
             <div className={`inline-flex items-center gap-2 px-4 py-2 rounded-full border text-xs font-semibold tracking-wide uppercase mb-6 ${darkMode
-                ? 'bg-blue-950/60 border-blue-800/60 text-blue-400'
-                : 'bg-slate-100 border-slate-300 text-slate-900 shadow-sm'
+                ? 'bg-[#15244F] border-[#263E80] text-[#B3C7FF]'
+                : 'bg-[#0c142b]/[0.06] border-[#0c142b]/20 text-[#0c142b] shadow-xs'
               }`}>
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-              <span>Available for Senior Mobile & Full-Stack Roles</span>
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
+              <span>Software Engineer • Full-Stack, Multi-Platform & Gen AI</span>
             </div>
 
             {/* Main Headline */}
             <h1 className={`text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.15] mb-6 ${darkMode ? 'text-white' : 'text-slate-900'
               }`}>
-              Hi, I'm <span className={darkMode ? 'text-blue-400' : 'text-slate-900 underline decoration-blue-600 decoration-4 underline-offset-8'}>Abhishek</span>
+              Hi, I'm <span className={darkMode ? 'text-[#88A6FF]' : 'text-[#0c142b]'}>Abhishek</span>
               <br />
-              <span className="text-2xl sm:text-4xl lg:text-5xl font-bold opacity-90 block mt-2">
-                Sr. Flutter & Full-Stack Developer
+              <span className={`text-2xl sm:text-4xl lg:text-5xl font-bold block mt-2 ${darkMode ? 'text-slate-200' : 'text-slate-800'}`}>
+                Software Engineer & Full-Stack Developer
               </span>
             </h1>
 
             {/* Tagline / Summary */}
-            <p className={`text-lg sm:text-xl leading-relaxed mb-8 max-w-2xl ${darkMode ? 'text-slate-300' : 'text-slate-700'
+            <p className={`text-lg sm:text-xl leading-relaxed mb-8 max-w-2xl ${darkMode ? 'text-slate-300' : 'text-slate-600'
               }`}>
-              {personalDetails.tagline} Proficient in <span className={`${darkMode ? 'text-blue-400' : 'text-slate-900'} font-bold`}>Flutter, Dart, React.js, Express.js, Firebase & Socket.IO</span> with expertise in delivering high-performance Android, iOS, and Web platforms.
+              {personalDetails.tagline} Proficient in <span className={`${darkMode ? 'text-[#88A6FF]' : 'text-[#0c142b]'} font-bold`}>Flutter (Android, iOS, Web, Windows & Desktop), Android (Kotlin), Java, Express.js, Adonis.js, React.js, PostgreSQL, Docker, Kubernetes, Gen AI & MCP</span>.
             </p>
 
             {/* CTA Buttons */}
@@ -45,8 +45,10 @@ export default function HeroSection({ darkMode }) {
                 download="Abhishek_Kachhawa_Resume.pdf"
                 target="_blank"
                 rel="noreferrer"
-                className={`w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl font-bold text-white shadow-xl transition-all hover:-translate-y-0.5 ${
-                  darkMode ? 'bg-blue-600 hover:bg-blue-500 shadow-blue-600/30' : 'bg-slate-900 hover:bg-slate-800 shadow-slate-900/20'
+                className={`w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl font-bold text-white shadow-lg transition-all hover:-translate-y-0.5 ${
+                  darkMode
+                    ? 'bg-[#1D357A] hover:bg-[#25449C] border border-[#4F75E8]/40 shadow-black/40'
+                    : 'bg-[#0c142b] hover:bg-[#16234a] shadow-[#0c142b]/25'
                 }`}
               >
                 <Download size={18} />
@@ -55,9 +57,9 @@ export default function HeroSection({ darkMode }) {
 
               <a
                 href="#projects"
-                className={`w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-bold border-2 transition-all ${darkMode
-                    ? 'bg-[#111827] border-slate-700 text-slate-200 hover:bg-slate-800 hover:border-slate-500'
-                    : 'bg-white border-slate-900 text-slate-900 hover:bg-slate-900 hover:text-white shadow-sm'
+                className={`w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-bold border transition-all ${darkMode
+                    ? 'bg-[#0c142b] border-[#263E80] text-slate-200 hover:bg-[#15244F] hover:border-[#4F75E8]/60'
+                    : 'bg-white border-[#0c142b]/30 text-[#0c142b] hover:bg-[#0c142b]/[0.06] hover:border-[#0c142b] shadow-sm'
                   }`}
               >
                 Explore Projects
@@ -67,8 +69,8 @@ export default function HeroSection({ darkMode }) {
               <a
                 href="#contact"
                 className={`w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-bold border transition-all ${darkMode
-                    ? 'bg-[#111827]/80 border-slate-800 text-slate-300 hover:bg-slate-800 hover:text-white'
-                    : 'bg-slate-100 border-slate-300 text-slate-800 hover:bg-slate-200'
+                    ? 'bg-[#0c142b]/70 border-[#1C2B57] text-slate-300 hover:bg-[#15244F] hover:text-white'
+                    : 'bg-white border-slate-200 text-slate-700 hover:bg-[#0c142b]/[0.06] hover:text-[#0c142b] shadow-sm'
                   }`}
               >
                 <Mail size={18} />
@@ -77,9 +79,9 @@ export default function HeroSection({ darkMode }) {
             </div>
 
             {/* Social & Contact Links */}
-            <div className={`flex items-center gap-6 pt-4 border-t w-full ${darkMode ? 'border-slate-800' : 'border-slate-200'
+            <div className={`flex items-center gap-6 pt-4 border-t w-full ${darkMode ? 'border-[#1C2B57]' : 'border-slate-200'
               }`}>
-              <span className={`text-xs font-bold uppercase tracking-wider ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
+              <span className={`text-xs font-bold uppercase tracking-wider ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>
                 Connect With Me
               </span>
               <div className="flex items-center gap-3">
@@ -88,8 +90,8 @@ export default function HeroSection({ darkMode }) {
                   target="_blank"
                   rel="noreferrer"
                   className={`p-2.5 rounded-xl border transition-all hover:scale-110 ${darkMode
-                      ? 'bg-[#111827] border-slate-800 text-slate-300 hover:text-white hover:border-slate-600'
-                      : 'bg-white border-slate-200 text-slate-700 hover:text-slate-950 shadow-sm'
+                      ? 'bg-[#0c142b] border-[#1C2B57] text-slate-300 hover:text-[#88A6FF] hover:border-[#4F75E8]/60'
+                      : 'bg-white border-slate-200 text-[#0c142b] hover:bg-[#0c142b]/[0.06] hover:border-[#0c142b]/40 shadow-sm'
                     }`}
                   title="LinkedIn"
                 >
@@ -100,8 +102,8 @@ export default function HeroSection({ darkMode }) {
                   target="_blank"
                   rel="noreferrer"
                   className={`p-2.5 rounded-xl border transition-all hover:scale-110 ${darkMode
-                      ? 'bg-[#111827] border-slate-800 text-slate-300 hover:text-white hover:border-slate-600'
-                      : 'bg-white border-slate-200 text-slate-700 hover:text-slate-950 shadow-sm'
+                      ? 'bg-[#0c142b] border-[#1C2B57] text-slate-300 hover:text-[#88A6FF] hover:border-[#4F75E8]/60'
+                      : 'bg-white border-slate-200 text-[#0c142b] hover:bg-[#0c142b]/[0.06] hover:border-[#0c142b]/40 shadow-sm'
                     }`}
                   title="GitHub"
                 >
@@ -110,8 +112,8 @@ export default function HeroSection({ darkMode }) {
                 <a
                   href={`mailto:${personalDetails.email}`}
                   className={`p-2.5 rounded-xl border transition-all hover:scale-110 ${darkMode
-                      ? 'bg-[#111827] border-slate-800 text-slate-300 hover:text-white hover:border-slate-600'
-                      : 'bg-white border-slate-200 text-slate-700 hover:text-slate-950 shadow-sm'
+                      ? 'bg-[#0c142b] border-[#1C2B57] text-slate-300 hover:text-[#88A6FF] hover:border-[#4F75E8]/60'
+                      : 'bg-white border-slate-200 text-[#0c142b] hover:bg-[#0c142b]/[0.06] hover:border-[#0c142b]/40 shadow-sm'
                     }`}
                   title="Email"
                 >
@@ -126,74 +128,79 @@ export default function HeroSection({ darkMode }) {
           <div className="lg:col-span-5 relative flex justify-center">
 
             {/* Frame */}
-            <div className={`relative w-full max-w-md p-6 rounded-3xl border shadow-2xl transition-all animate-float ${darkMode
-                ? 'bg-[#111827]/90 border-slate-800 shadow-2xl shadow-black/50'
-                : 'bg-white border-slate-200/90 shadow-xl'
+            <div className={`relative w-full max-w-md p-6 rounded-3xl border transition-all animate-float ${darkMode
+                ? 'bg-[#0c142b] border-[#1C2B57] shadow-2xl shadow-black/50'
+                : 'bg-white border-slate-200/90 shadow-xl shadow-[#0c142b]/5'
               }`}>
 
               {/* Top Header Controls */}
-              <div className={`flex items-center justify-between pb-4 mb-4 border-b ${darkMode ? 'border-slate-800' : 'border-slate-200'
+              <div className={`flex items-center justify-between pb-4 mb-4 border-b ${darkMode ? 'border-[#1C2B57]' : 'border-slate-200'
                 }`}>
                 <div className="flex items-center gap-2">
-                  <div className="w-3 h-3 rounded-full bg-slate-600" />
-                  <div className="w-3 h-3 rounded-full bg-slate-500" />
-                  <div className="w-3 h-3 rounded-full bg-slate-400" />
+                  <div className="w-3 h-3 rounded-full bg-rose-400/80" />
+                  <div className="w-3 h-3 rounded-full bg-amber-400/80" />
+                  <div className="w-3 h-3 rounded-full bg-emerald-400/80" />
                 </div>
-                <span className={`text-xs font-mono font-bold flex items-center gap-1 ${darkMode ? 'text-blue-400' : 'text-slate-900'
+                <span className={`text-xs font-mono font-bold flex items-center gap-1 ${darkMode ? 'text-[#88A6FF]' : 'text-[#0c142b]'
                   }`}>
-                  <Sparkles size={12} /> Flutter & React Native
+                  <Sparkles size={12} /> Software Engineering & AI
                 </span>
               </div>
 
               {/* Developer Badge Card */}
-              <div className={`p-4 rounded-2xl border mb-4 flex items-center gap-4 ${darkMode ? 'bg-[#0B0F19] border-slate-800' : 'bg-slate-50 border-slate-200'
+              <div className={`p-4 rounded-2xl border mb-4 flex items-center gap-4 ${darkMode ? 'bg-[#080D1D] border-[#1C2B57]' : 'bg-[#0c142b]/[0.04] border-[#0c142b]/15'
                 }`}>
                 <div className="relative group shrink-0">
-                  <div className="w-16 h-16 rounded-2xl p-0.5 bg-slate-900 border-2 border-blue-500/40 shadow-md overflow-hidden">
+                  <div className={`w-16 h-16 rounded-2xl p-0.5 border-2 shadow-md overflow-hidden ${
+                    darkMode ? 'bg-[#0c142b] border-[#4F75E8]/50' : 'bg-white border-[#0c142b]/25'
+                  }`}>
                     <img
                       src={personalDetails.profileImage}
                       alt={personalDetails.name}
                       className="w-full h-full object-cover rounded-[14px] transform group-hover:scale-110 transition-transform duration-300"
                     />
                   </div>
-                  <span className="absolute -bottom-1 -right-1 w-4 h-4 bg-emerald-500 border-2 border-slate-900 rounded-full shadow" title="Available for Hire" />
+                  <span className={`absolute -bottom-1 -right-1 w-4 h-4 bg-emerald-500 border-2 rounded-full shadow ${
+                    darkMode ? 'border-[#0c142b]' : 'border-white'
+                  }`} title="Available for Hire" />
                 </div>
                 <div className="text-left flex-1 min-w-0">
                   <h4 className={`font-bold text-base flex items-center gap-1.5 truncate ${darkMode ? 'text-white' : 'text-slate-900'
                     }`}>
                     {personalDetails.name}
-                    <ShieldCheck size={16} className={darkMode ? "text-blue-400 shrink-0" : "text-slate-900 shrink-0"} />
+                    <ShieldCheck size={16} className={darkMode ? "text-[#88A6FF] shrink-0" : "text-[#0c142b] shrink-0"} />
                   </h4>
                   <p className={`text-xs flex items-center gap-1 font-medium truncate ${darkMode ? 'text-slate-400' : 'text-slate-600'
                     }`}>
-                    <MapPin size={12} className={darkMode ? "text-blue-400 shrink-0" : "text-slate-700 shrink-0"} /> {personalDetails.location}
+                    <MapPin size={12} className={darkMode ? "text-[#88A6FF] shrink-0" : "text-[#0c142b] shrink-0"} /> {personalDetails.location}
                   </p>
                 </div>
               </div>
 
               {/* Floating Code Snippet */}
-              <div className={`p-4 rounded-2xl border text-left font-mono text-xs space-y-2 mb-4 ${darkMode ? 'bg-[#070A10] border-slate-800/80 text-slate-300' : 'bg-slate-900 text-slate-200 border-slate-800'
-                }`}>
-                <p className="text-blue-400"><span className="text-slate-400">const</span> developer = &#123;</p>
-                <p className="pl-4"><span className="text-slate-400">role:</span> <span className="text-emerald-400">'Sr. Flutter Developer'</span>,</p>
-                <p className="pl-4"><span className="text-slate-400">liveApps:</span> <span className="text-amber-400">15</span>,</p>
-                <p className="pl-4"><span className="text-slate-400">stack:</span> [<span className="text-blue-300">'Flutter'</span>, <span className="text-blue-300">'Dart'</span>, <span className="text-blue-300">'React'</span>, <span className="text-blue-300">'Node'</span>],</p>
-                <p className="pl-4"><span className="text-slate-400">stateMgmt:</span> [<span className="text-blue-300">'Provider'</span>, <span className="text-blue-300">'GetX'</span>, <span className="text-blue-300">'BLoC'</span>],</p>
-                <p className="pl-4"><span className="text-slate-400">realTime:</span> <span className="text-sky-300">'Socket.IO & FCM'</span></p>
+              <div className={`p-4 rounded-2xl border text-left font-mono text-xs space-y-2 mb-4 ${
+                darkMode ? 'bg-[#050812] border-[#1C2B57] text-slate-300' : 'bg-slate-50 border-slate-200 text-slate-700'
+              }`}>
+                <p className={darkMode ? "text-[#88A6FF]" : "text-[#0c142b]"}><span className={darkMode ? "text-slate-400" : "text-slate-500"}>const</span> engineer = &#123;</p>
+                <p className="pl-4"><span className={darkMode ? "text-slate-400" : "text-slate-500"}>role:</span> <span className={darkMode ? "text-emerald-400" : "text-emerald-700"}>'Software Engineer'</span>,</p>
+                <p className="pl-4"><span className={darkMode ? "text-slate-400" : "text-slate-500"}>flutter:</span> [<span className={darkMode ? "text-[#B3C7FF]" : "text-[#0c142b]"}>'Android'</span>, <span className={darkMode ? "text-[#B3C7FF]" : "text-[#0c142b]"}>'iOS'</span>, <span className={darkMode ? "text-[#B3C7FF]" : "text-[#0c142b]"}>'Web'</span>, <span className={darkMode ? "text-[#B3C7FF]" : "text-[#0c142b]"}>'Windows'</span>],</p>
+                <p className="pl-4"><span className={darkMode ? "text-slate-400" : "text-slate-500"}>backend:</span> [<span className={darkMode ? "text-[#B3C7FF]" : "text-[#0c142b]"}>'Express.js'</span>, <span className={darkMode ? "text-[#B3C7FF]" : "text-[#0c142b]"}>'Adonis.js'</span>, <span className={darkMode ? "text-[#B3C7FF]" : "text-[#0c142b]"}>'Java'</span>],</p>
+                <p className="pl-4"><span className={darkMode ? "text-slate-400" : "text-slate-500"}>data:</span> [<span className={darkMode ? "text-[#B3C7FF]" : "text-[#0c142b]"}>'PostgreSQL'</span>, <span className={darkMode ? "text-[#B3C7FF]" : "text-[#0c142b]"}>'MySQL'</span>, <span className={darkMode ? "text-[#B3C7FF]" : "text-[#0c142b]"}>'MongoDB'</span>],</p>
+                <p className="pl-4"><span className={darkMode ? "text-slate-400" : "text-slate-500"}>cloudAI:</span> [<span className={darkMode ? "text-indigo-300" : "text-indigo-700"}>'Docker'</span>, <span className={darkMode ? "text-indigo-300" : "text-indigo-700"}>'K8s'</span>, <span className={darkMode ? "text-indigo-300" : "text-indigo-700"}>'Gen AI'</span>, <span className={darkMode ? "text-indigo-300" : "text-indigo-700"}>'MCP'</span>]</p>
                 <p>&#125;;</p>
               </div>
 
               {/* Live App Badge Showcase */}
               <div className="grid grid-cols-2 gap-3">
-                <div className={`p-3 rounded-xl border text-left ${darkMode ? 'bg-[#0B0F19] border-slate-800' : 'bg-slate-50 border-slate-200'
+                <div className={`p-3 rounded-xl border text-left ${darkMode ? 'bg-[#080D1D] border-[#1C2B57]' : 'bg-[#0c142b]/[0.05] border-[#0c142b]/15'
                   }`}>
-                  <div className={`font-extrabold text-xl ${darkMode ? 'text-blue-400' : 'text-slate-900'}`}>15+</div>
-                  <div className={`text-xs font-semibold ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>Play Store Apps</div>
+                  <div className={`font-extrabold text-xl ${darkMode ? 'text-[#88A6FF]' : 'text-[#0c142b]'}`}>15+</div>
+                  <div className={`text-xs font-semibold ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>Production Apps</div>
                 </div>
-                <div className={`p-3 rounded-xl border text-left ${darkMode ? 'bg-[#0B0F19] border-slate-800' : 'bg-slate-50 border-slate-200'
+                <div className={`p-3 rounded-xl border text-left ${darkMode ? 'bg-[#080D1D] border-[#1C2B57]' : 'bg-[#0c142b]/[0.05] border-[#0c142b]/15'
                   }`}>
-                  <div className={`font-extrabold text-xl ${darkMode ? 'text-blue-400' : 'text-slate-900'}`}>2+ Yrs</div>
-                  <div className={`text-xs font-semibold ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>Experience</div>
+                  <div className={`font-extrabold text-xl ${darkMode ? 'text-[#88A6FF]' : 'text-[#0c142b]'}`}>All Platforms</div>
+                  <div className={`text-xs font-semibold ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>Mobile, Web & Desktop</div>
                 </div>
               </div>
 
@@ -208,14 +215,14 @@ export default function HeroSection({ darkMode }) {
             <div
               key={idx}
               className={`p-5 rounded-2xl border transition-all duration-300 hover:-translate-y-1 ${darkMode
-                  ? 'bg-[#111827]/90 border-slate-800 hover:border-blue-500/40 hover:shadow-lg hover:shadow-blue-500/5'
-                  : 'bg-white border-slate-200 shadow-sm hover:shadow-md hover:border-slate-300'
+                  ? 'bg-[#0c142b] border-[#1C2B57] hover:border-[#4F75E8]/60 hover:shadow-lg hover:shadow-black/30'
+                  : 'bg-white border-slate-200 shadow-sm hover:shadow-md hover:border-[#0c142b]/35'
                 }`}
             >
-              <div className={`text-3xl sm:text-4xl font-extrabold mb-1 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
+              <div className={`text-3xl sm:text-4xl font-extrabold mb-1 ${darkMode ? 'text-white' : 'text-[#0c142b]'}`}>
                 {stat.value}
               </div>
-              <div className={`text-xs sm:text-sm font-semibold ${darkMode ? 'text-slate-400' : 'text-slate-700'}`}>
+              <div className={`text-xs sm:text-sm font-semibold ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
                 {stat.label}
               </div>
             </div>

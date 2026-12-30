@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Cpu, Smartphone, Code, Database, Terminal } from 'lucide-react';
+import { Cpu, Smartphone, Code, Database, Terminal, Sparkles } from 'lucide-react';
 import TechIcon, { techIconMap } from './TechLogos';
 import { skillCategories } from '../data/portfolioData';
 
@@ -13,14 +13,19 @@ export default function SkillsSection({ darkMode }) {
       case 'Code': return <Code size={20} />;
       case 'Database': return <Database size={20} />;
       case 'Terminal': return <Terminal size={20} />;
+      case 'Sparkles': return <Sparkles size={20} />;
       default: return <Code size={20} />;
     }
   };
 
   const ecosystemTechs = [
-    "Flutter", "Dart", "Provider", "GetX", "BLoC", "Riverpod", "React.js", "Node.js & Express.js", 
-    "Adonis.js", "Tailwind CSS", "MongoDB", "MySQL", "Hive & SQLite Local DB", "Firebase (Auth, FCM, Firestore)", "Socket.IO & Realtime Chat", 
-    "Google Maps Integration", "Razorpay Payment Gateway", "REST APIs Integration", "Java", "Kotlin (Android)", "Swift (iOS)", "JavaScript / TypeScript", "Git & GitHub", "Postman"
+    "Flutter (Android, iOS, Web, Windows & Desktop)", "Android (Kotlin)", "Dart", "Java", "Swift (iOS)",
+    "React.js", "Node.js & Express.js", "Adonis.js", "PostgreSQL", "MySQL", "MongoDB",
+    "Generative AI (Gen AI)", "MCP (Model Context Protocol)", "AI & LLM Integrations",
+    "Docker", "Kubernetes", "Git & GitHub", "Tailwind CSS", "JavaScript / TypeScript",
+    "Provider", "GetX", "BLoC", "Riverpod",
+    "Firebase (Auth, FCM, Firestore)", "Socket.IO & Realtime Chat", "Hive & SQLite Local DB",
+    "Google Maps Integration", "Razorpay Payment Gateway", "REST APIs Integration", "Postman"
   ];
 
   return (
@@ -29,15 +34,15 @@ export default function SkillsSection({ darkMode }) {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider mb-4 ${
-            darkMode ? 'bg-blue-950/60 border border-blue-800/60 text-blue-400' : 'bg-slate-100 border border-slate-300 text-slate-900'
+          <div className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border text-xs font-semibold uppercase tracking-wider mb-4 ${
+            darkMode ? 'bg-[#15244F] border-[#263E80] text-[#B3C7FF]' : 'bg-[#0c142b]/[0.06] border-[#0c142b]/20 text-[#0c142b]'
           }`}>
             <Cpu size={14} /> Skills & Expertise
           </div>
           <h2 className={`text-3xl sm:text-4xl font-extrabold tracking-tight mb-4 ${
             darkMode ? 'text-white' : 'text-slate-900'
           }`}>
-            Technical <span className={darkMode ? 'text-blue-400' : 'text-blue-900 underline decoration-2 underline-offset-4'}>Capabilities & Tech Stack</span>
+            Technical <span className={darkMode ? 'text-[#88A6FF]' : 'text-[#0c142b]'}>Capabilities & Tech Stack</span>
           </h2>
           <p className={`text-base sm:text-lg ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
             Comprehensive skillset spanning cross-platform mobile engineering, backend APIs, state management, and cloud integrations.
@@ -52,14 +57,14 @@ export default function SkillsSection({ darkMode }) {
               <button
                 key={idx}
                 onClick={() => setActiveCategory(idx)}
-                className={`flex items-center gap-2.5 px-5 py-3 rounded-2xl text-sm font-semibold transition-all duration-200 ${
+                className={`flex items-center gap-2.5 px-5 py-3 rounded-2xl text-sm font-semibold transition-all duration-200 cursor-pointer ${
                   isActive
                     ? darkMode
-                      ? 'bg-blue-600 text-white shadow-lg shadow-blue-600/30 scale-105'
-                      : 'bg-slate-900 text-white shadow-lg scale-105'
+                      ? 'bg-[#1D357A] text-white border border-[#4F75E8]/40 shadow-lg shadow-black/40 scale-[1.02]'
+                      : 'bg-[#0c142b] text-white shadow-lg shadow-[#0c142b]/25 scale-[1.02]'
                     : darkMode
-                      ? 'bg-[#111827] border border-slate-800 text-slate-400 hover:text-white hover:bg-slate-800'
-                      : 'bg-white border border-slate-200 text-slate-700 hover:text-slate-950 hover:bg-slate-100'
+                      ? 'bg-[#0c142b] border border-[#1C2B57] text-slate-300 hover:text-white hover:bg-[#15244F]'
+                      : 'bg-white border border-slate-200 text-slate-700 hover:text-[#0c142b] hover:border-[#0c142b]/40 shadow-xs'
                 }`}
               >
                 {getCategoryIcon(cat.icon)}
@@ -70,62 +75,43 @@ export default function SkillsSection({ darkMode }) {
         </div>
 
         {/* Active Category Skill Cards with Brand Icons */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-left">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-left">
           {skillCategories[activeCategory].skills.map((skill, idx) => (
             <div
               key={idx}
-              className={`p-6 rounded-3xl border transition-all duration-300 hover:-translate-y-1 ${
+              className={`p-4 sm:p-5 rounded-2xl border transition-all duration-300 hover:-translate-y-1 flex items-center justify-between gap-3 ${
                 darkMode
-                  ? 'bg-[#111827]/90 border-slate-800/90 hover:border-blue-500/40 hover:shadow-xl hover:shadow-blue-500/5 shadow-xl'
-                  : 'bg-white border-slate-200 shadow-sm hover:shadow-md hover:border-slate-300'
+                  ? 'bg-[#0c142b] border-[#1C2B57] hover:border-[#4F75E8]/60 hover:shadow-xl hover:shadow-black/30 shadow-lg shadow-black/20'
+                  : 'bg-white border-slate-200 shadow-sm hover:shadow-md hover:border-[#0c142b]/35'
               }`}
             >
-              <div className="flex items-center justify-between mb-4">
-                <div className="flex items-center gap-3">
-                  <TechIcon name={skill.name} size={22} darkMode={darkMode} />
-                  <div>
-                    <h4 className={`font-bold text-base ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-                      {skill.name}
-                    </h4>
-                    <span className="text-xs font-mono text-slate-400">
-                      {skill.level}% Proficiency
-                    </span>
-                  </div>
-                </div>
-                {skill.highlight && (
-                  <span className={`px-2.5 py-1 rounded-full text-[10px] font-extrabold tracking-wider uppercase border ${
-                    darkMode ? 'bg-blue-950/80 text-blue-400 border-blue-800/60' : 'bg-slate-100 text-slate-900 border-slate-300'
-                  }`}>
-                    Core Skill
-                  </span>
-                )}
+              <div className="flex items-center gap-3.5 min-w-0">
+                <TechIcon name={skill.name} size={22} darkMode={darkMode} />
+                <h4 className={`font-bold text-sm sm:text-base leading-snug ${darkMode ? 'text-white' : 'text-slate-900'}`}>
+                  {skill.name}
+                </h4>
               </div>
-
-              {/* Progress Bar */}
-              <div className={`w-full h-2.5 rounded-full overflow-hidden p-0.5 border ${
-                darkMode ? 'bg-[#0B0F19] border-slate-800' : 'bg-slate-100 border-slate-200'
-              }`}>
-                <div
-                  className={`h-full rounded-full transition-all duration-1000 ease-out ${
-                    darkMode ? 'bg-blue-500 shadow-sm shadow-blue-500/50' : 'bg-slate-900'
-                  }`}
-                  style={{ width: `${skill.level}%` }}
-                />
-              </div>
+              {skill.highlight && (
+                <span className={`px-2.5 py-1 rounded-full text-[10px] font-extrabold tracking-wider uppercase border shrink-0 ${
+                  darkMode ? 'bg-[#15244F] text-[#B3C7FF] border-[#263E80]' : 'bg-[#0c142b]/[0.06] text-[#0c142b] border-[#0c142b]/20'
+                }`}>
+                  Core
+                </span>
+              )}
             </div>
           ))}
         </div>
 
         {/* All Tech Stack Ecosystem with Icons */}
         <div className={`mt-16 p-8 rounded-3xl border text-left ${
-          darkMode ? 'bg-[#0E1526] border-slate-800' : 'bg-slate-50 border-slate-200'
+          darkMode ? 'bg-[#0c142b]/80 border-[#1C2B57]' : 'bg-white border-slate-200 shadow-sm'
         }`}>
           <div className="flex items-center justify-between mb-6">
             <div>
               <h3 className={`text-xl font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>
                 Full Technology Ecosystem
               </h3>
-              <p className="text-xs text-slate-400 mt-1">
+              <p className={`text-xs mt-1 ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>
                 Official languages, frameworks, state managers & cloud tools used across projects.
               </p>
             </div>
@@ -137,8 +123,8 @@ export default function SkillsSection({ darkMode }) {
                 key={idx}
                 className={`flex items-center gap-2.5 px-4 py-2 rounded-2xl border transition-all hover:scale-105 ${
                   darkMode
-                    ? 'bg-[#111827] border-slate-800 text-slate-200 hover:border-blue-500/50 hover:bg-slate-800'
-                    : 'bg-white border-slate-200 text-slate-800 shadow-sm hover:border-slate-400'
+                    ? 'bg-[#080D1D] border-[#1C2B57] text-slate-200 hover:border-[#4F75E8]/60 hover:bg-[#15244F]'
+                    : 'bg-slate-50 border-slate-200 text-slate-800 hover:border-[#0c142b]/40 hover:bg-[#0c142b]/[0.05]'
                 }`}
               >
                 <TechIcon name={techName} size={18} darkMode={darkMode} />
